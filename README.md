@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/SaikouTV](https://github.com/MarshMeadow/SaikouTV)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # **Saikou**
 <p align="center">
    <a href="https://discord.gg/saikou-app"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white"></a>
